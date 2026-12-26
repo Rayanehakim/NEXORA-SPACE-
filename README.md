@@ -1,5 +1,7 @@
 # NEXORA SPACE — ECHO VOID ATLAS
 
+## Demo — Askja and the lunar south pole\n\nOpen the [trial data](data/evidence/askja-moon-trial/scenarios.json) and select the first scenario (`average`). These provisional values use a [320 m grid](data/evidence/askja-moon-trial/study.json).\n\n| Sample | Mean slope | 90th-percentile slope |\n|---|---:|---:|\n| Askja | 5.88° | 14.92° |\n| Lunar reference | 11.92° | 19.80° |\n\nTry a different sampling offset in the same file. Does the gap persist? These windows alone cannot establish analogue suitability.
+
 *Explore Earth. Understand other worlds. Plan with evidence.*
 
 NEXORA SPACE is an interactive planetary-analogue investigation platform that connects Earth observation, planetary topography, and simulated reconnaissance. It helps users explore terrestrial environments that may offer useful comparisons for studying the Moon and Mars—while making the limits of those comparisons visible.
